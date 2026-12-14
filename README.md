@@ -53,6 +53,11 @@ python scripts/seo_geo_audit.py --url https://ai-purplemaple.com/
 python -W error -m unittest discover -s tests -v
 ```
 
+## Related Production Architecture Write-Ups
+
+- **[Cloud Run Build Tarball Diet (761 MB to 4.58 MB) & Cloudflare Tiered Caching Playbook](https://ai-purplemaple.com/articles/cloud-run-dockerignore-cloudflare-caching.html)** — Live HTTP header verification (`Cache-Control: no-cache`, sensitive file 404 + `noindex`, and `*.run.app` 301 canonicalization).
+- **[Solo Full-Stack CI/CD & Automated Release Engineering Notes](https://ai-purplemaple.com/build-in-public.html)** — End-to-end verification gates and postmortems across 20+ live sites.
+
 ## License
 
 Released under the [MIT License](LICENSE).
